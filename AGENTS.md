@@ -17,3 +17,8 @@ Use the repository's documented test commands for affected code; distinguish tes
 For routine PRs in this repository within the owner's request, no additional per-PR owner confirmation is needed once the diff demonstrably serves the request, all required validation, reviews and checks pass, and there are no conflicts or unresolved findings. Confirm the reviewed head and target immediately before a normal PR merge, revalidate any changed diff, and verify the result on main. Do not merge drafts, held work or anything with uncertain ownership or evidence.
 
 This does not authorize releases, publication or deployment (including automatic effects of a merge), access, visibility or credential changes, destructive operations or other separately gated actions. All existing protections and review requirements remain in force. In particular, this is not approval to change scoring or product behavior, transmit user data, sign builds, distribute through TestFlight or publish an app.
+
+## Mac mini の RDC 接続でブラウザを使う場合（Cua Driver を含む）
+
+全サービス共通。接続・再接続のたびに、URL を開く前に許可されたブラウザの全ウィンドウと既存タブを確認する。対象サービス・アカウント・作業権限が一致するログイン済みタブを優先して再利用する。未保存の入力や他の作業を妨げない。確認できない場合は再確認し、不明のまま新規タブを開かない。
+再利用できるタブがないと確認した場合だけ、許可範囲内で新規タブを開く。終了時は今回追加した不要なタブだけを閉じ、既存のログイン済みタブが残っていることを確認する。専用テスト環境の隔離と既存の操作制限を守る。

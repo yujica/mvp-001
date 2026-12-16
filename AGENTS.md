@@ -11,3 +11,9 @@ Aim for first-rate specialist results rather than merely adequate work (120–20
 Prioritize simple, reliable design, accurate scoring and extraction, missing-data handling, accessibility, and useful tests of boundary conditions. Compare alternatives, identify root causes, verify with suitable tests and measurements, fix issues, and re-verify. Report actual results, uncertainty and deferred improvements. Preserve approved scope, data privacy, review independence and human approval gates. Do not add unnecessary dependencies, silently change scoring semantics or claim unmeasured improvements.
 
 Use the repository's documented test commands for affected code; distinguish tests that ran from those blocked by the available environment.
+
+## Routine repository merges
+
+For routine PRs in this repository within the owner's request, no additional per-PR owner confirmation is needed once the diff demonstrably serves the request, all required validation, reviews and checks pass, and there are no conflicts or unresolved findings. Confirm the reviewed head and target immediately before a normal PR merge, revalidate any changed diff, and verify the result on main. Do not merge drafts, held work or anything with uncertain ownership or evidence.
+
+This does not authorize releases, publication or deployment (including automatic effects of a merge), access, visibility or credential changes, destructive operations or other separately gated actions. All existing protections and review requirements remain in force. In particular, this is not approval to change scoring or product behavior, transmit user data, sign builds, distribute through TestFlight or publish an app.
